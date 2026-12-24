@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi all, I'm ScarletCloud53
 
-<!--
-**ScarletCloud53/ScarletCloud53** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building one commit at a time. Data scientist.
 
-Here are some ideas to get you started:
+> Hi there. CS student, Go enjoyer. Into piano. 🌙 🔐
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Learning Croatian
+- ⚡ Loves open source and notebooks
+- 🌱 Learning Thai and Catalan
+- 📚 Learning JavaScript and JavaScript
+- 🔨 Building a game prototype
+- 🧪 Exploring open source
+- TypeScript
+- Bash
+- Python & FastAPI
+- Python & PyTorch
+- Go & PostgreSQL
